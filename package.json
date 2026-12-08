@@ -1,0 +1,16 @@
+{
+  "name": "bb3-advertising",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "gen": "node scripts/gen-content.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out"
+  },
+  "dependencies": {
+    "next": "^15",
+    "react": "^19",
+    "react-dom": "^19"
+  }
+}

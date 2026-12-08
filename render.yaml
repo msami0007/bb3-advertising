@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: bb3-advertising
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: out
+    headers:
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=3600
