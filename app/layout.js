@@ -12,7 +12,7 @@ const tokens = `:root {
 }`;
 const org = { "@context": "https://schema.org", "@type": "Organization", name: "BB3 Advertising", url: "https://www.bb3advertising.com", email: "Hello@bb3advertising.com", founder: { "@type": "Person", name: "Ariel Brooks Benz" }, parentOrganization: { "@type": "Organization", name: "Megabite LLC" } };
 const enter = "document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)";
-const css = ["/assets/system.css", "/assets/ui/cards.css", "/assets/motion/motion.css", "/assets/layout/layout.css", "/assets/icons/icon.css", "/css/page.css?v=14", "/css/bold.css?v=14"];
+const css = ["/assets/system.css", "/assets/ui/cards.css", "/assets/motion/motion.css", "/assets/layout/layout.css", "/assets/icons/icon.css", "/css/page.css?v=14", "/css/bold.css?v=15"];
 
 export const metadata = {
   metadataBase: new URL("https://www.bb3advertising.com"),
